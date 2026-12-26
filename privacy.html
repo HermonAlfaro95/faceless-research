@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · faceless-research</title>
+<meta name="description" content="What faceless-research reads from YouTube, how long it keeps it, who receives it and how to delete it.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+<a class="name" href="index.html">faceless-research</a>
+<nav><a href="privacy.html">Privacy Policy</a> <a href="terms.html">Terms of Service</a></nav>
+</header>
+<main>
+<h1>Privacy Policy</h1>
+<p class="meta">Last updated: 26 December 2026. Version 1.</p>
+<p>faceless-research is a private command-line tool. It is operated by an independent developer based in Chile, who is also its only user. Contact: <a href="mailto:monchi.alfaro95@gmail.com">monchi.alfaro95@gmail.com</a>.</p>
+<p><strong>The tool uses YouTube API Services.</strong> Google’s handling of data is described in the <a href="https://www.google.com/policies/privacy">Google Privacy Policy</a>. By using the tool, the user also agrees to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</p>
+
+<h2>Data the tool reads and stores</h2>
+<div class="wrap"><table>
+<tr><th>Data</th><th>Used to</th><th>Kept for</th></tr>
+<tr><td>Public titles, channel names, descriptions and tags</td><td>Find topics and reference channels</td><td>Up to 30 days, then deleted or refreshed</td></tr>
+<tr><td>Public statistics: views, likes, comment and subscriber counts</td><td>Show how videos and channels are doing, with the date they were read</td><td>Up to 30 days, then deleted or refreshed</td></tr>
+<tr><td>Public comment text, without the author’s name</td><td>Understand what viewers ask about a topic</td><td>Up to 30 days</td></tr>
+<tr><td>The connected channel’s name and ID, and the IDs of videos published with the tool</td><td>Make sure a video goes to the right channel and is not sent twice</td><td>While access remains authorized. This is checked at least every 30 days, and the name is refreshed then</td></tr>
+<tr><td>The connected channel’s analytics</td><td>Measure the user’s own videos</td><td>While access remains authorized. This is checked every 30 days</td></tr>
+<tr><td>Google access tokens</td><td>Act on the connected channel</td><td>Until access is revoked</td></tr>
+</table></div>
+<p>The data is stored on the operator’s computer. The tool does not show ads, does not use cookies and does not collect data about viewers beyond the aggregated analytics YouTube provides.</p>
+
+<h2>Permissions requested from Google</h2>
+<ul>
+<li><code>youtube.readonly</code>: confirm which channel is connected and read its videos and playlists.</li>
+<li><code>yt-analytics.readonly</code>: read that channel’s analytics.</li>
+<li><code>youtube.upload</code>: upload a video and its thumbnail after the user approves them. Requested only when the user connects a channel for uploading.</li>
+<li><code>youtube.force-ssl</code>: edit video details, captions and playlists, one approved change at a time. Requested only if the user turns on channel management.</li>
+</ul>
+<p>The user signs in on Google’s own page. The tool never sees the password. Reading and publishing use separate credentials, and the publishing one is held by a separate program.</p>
+
+<h2>Who receives data</h2>
+<ul>
+<li><strong>Google and YouTube</strong>, to answer API requests and receive uploads.</li>
+<li><strong>Anthropic</strong> (Claude), a service provider that processes the public data listed above to help with research, and the connected channel’s analytics to explain the user’s own results.</li>
+</ul>
+<p>Other providers help make the user’s own videos: OpenAI, Google Gemini, fal.ai, ElevenLabs and Google Drive. They are not sent data obtained from YouTube API Services. Data is not sold, rented or shared with anyone else, and other people cannot query it through this tool. The operator does not use it to train models.</p>
+
+<h2>Metrics that do not come from YouTube</h2>
+<p>The tool does not calculate its own metrics from YouTube data unless YouTube has given written permission. If that happens, each one will be labeled “Independent estimate. Not provided by YouTube”, with its formula, date and sample size. With the same permission, public statistics and those metrics could be kept for up to 36 calendar months. Titles, names, descriptions and comments would still follow the 30-day limit. This page will be updated first.</p>
+
+<h2>Revoking access and deleting data</h2>
+<ul>
+<li><strong>From the tool:</strong> the <code>revoke</code> command cancels access with Google and deletes the token and the channel’s analytics stored with it. This is completed within 7 days at most. The publishing program has its own <code>desconectar</code> command, which cancels its access and deletes its token, the channel’s name and ID, and the IDs of published videos.</li>
+<li><strong>From Google:</strong> access can be removed at <a href="https://myaccount.google.com/permissions">Google’s security settings page</a>. The tool then deletes the related data within 30 days.</li>
+<li><strong>By request:</strong> anyone whose data may be stored can write to <a href="mailto:monchi.alfaro95@gmail.com">monchi.alfaro95@gmail.com</a>. It will be deleted within 7 days.</li>
+</ul>
+<p>Deleting data stored by this tool does not delete anything on YouTube. That has to be done on YouTube.</p>
+
+<h2>Security</h2>
+<p>Tokens and keys are kept in files that only the operator’s account can read. When a channel is connected for publishing, that token is kept by a separate system account that the operator’s own programs cannot read. None of them are in the source code repository.</p>
+
+<h2>This website</h2>
+<p>These pages have no cookies, forms or analytics. The hosting provider may keep technical logs of visits.</p>
+
+<h2>Changes and questions</h2>
+<p>If the tool starts using data in a new way, this policy will change first and the user will be asked to accept it again. Questions and complaints: <a href="mailto:monchi.alfaro95@gmail.com">monchi.alfaro95@gmail.com</a>.</p>
+</main>
+<footer>
+<p>faceless-research is an independent project. It is not affiliated with, sponsored by or endorsed by YouTube or Google.<br>
+<a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> · <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> · <a href="https://www.google.com/policies/privacy">Google Privacy Policy</a></p>
+</footer>
+</body>
+</html>
